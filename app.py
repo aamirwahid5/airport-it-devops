@@ -8,7 +8,7 @@ app = Flask(__name__)
 def dashboard():
     return render_template(
         "index.html",
-        version="1.0.0",
+        version="1.0.1",
         hostname=platform.node(),
         deployment_time=datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     )
